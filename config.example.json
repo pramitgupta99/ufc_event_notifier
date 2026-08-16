@@ -1,8 +1,0 @@
-{
-  "smtp_host": "smtp.gmail.com",
-  "smtp_port": 587,
-  "sender_email": "your_gmail_address@gmail.com",
-  "sender_app_password": "xxxx xxxx xxxx xxxx",
-  "recipient_email": "gupta.pramit@gmail.com",
-  "poll_interval_seconds": 60
-}
